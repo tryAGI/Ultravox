@@ -59,6 +59,7 @@ namespace Ultravox
         /// </param>
         /// <param name="paused"></param>
         /// <param name="calls">
+        /// The calls to schedule, at most 10,000.<br/>
         /// Included only in requests
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>

@@ -5981,6 +5981,8 @@ components:
           items:
             $ref: '#/components/schemas/ScheduledCall'
           writeOnly: true
+          description: The calls to schedule, at most 10,000.
+          maxItems: 10000
           minItems: 1
     PatchedSetTtsApiKeysRequest:
       type: object
@@ -6460,6 +6462,8 @@ components:
           items:
             $ref: '#/components/schemas/ScheduledCall'
           writeOnly: true
+          description: The calls to schedule, at most 10,000.
+          maxItems: 10000
           minItems: 1
       required:
       - batchId
