@@ -89,6 +89,7 @@ namespace Ultravox
         public global::System.DateTime? EndedAt { get; set; }
 
         /// <summary>
+        /// The calls to schedule, at most 10,000.<br/>
         /// Included only in requests
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("calls")]
@@ -143,6 +144,7 @@ namespace Ultravox
         /// Included only in responses
         /// </param>
         /// <param name="calls">
+        /// The calls to schedule, at most 10,000.<br/>
         /// Included only in requests
         /// </param>
 #if NET7_0_OR_GREATER
