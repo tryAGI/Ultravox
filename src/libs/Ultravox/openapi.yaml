@@ -4012,12 +4012,18 @@ components:
           nullable: true
           readOnly: true
           description: The maximum number of corpora allowed for this account.
+        allowsExternalTts:
+          type: boolean
+          description: Whether this account may bring its own TTS provider (provider
+            keys, external voices and generic voices).
+          readOnly: true
       required:
       - accountId
       - activeCalls
       - allowedConcurrentCalls
       - allowedCorpora
       - allowedVoices
+      - allowsExternalTts
       - allowsFreeShortCalls
       - billingUrl
       - freeTimeRemaining

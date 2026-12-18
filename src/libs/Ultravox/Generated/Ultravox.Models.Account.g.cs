@@ -133,6 +133,14 @@ namespace Ultravox
         public int? AllowedCorpora { get; set; }
 
         /// <summary>
+        /// Whether this account may bring its own TTS provider (provider keys, external voices and generic voices).<br/>
+        /// Included only in responses
+        /// </summary>
+        /// <default>default!</default>
+        [global::System.Text.Json.Serialization.JsonPropertyName("allowsExternalTts")]
+        public bool AllowsExternalTts { get; set; } = default!;
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -205,6 +213,10 @@ namespace Ultravox
         /// Whether this account's short calls may be billed as free when admissionPreference is set to CALL_ADMISSION_PREFERENCE_LOWEST_COST.<br/>
         /// Included only in responses
         /// </param>
+        /// <param name="allowsExternalTts">
+        /// Whether this account may bring its own TTS provider (provider keys, external voices and generic voices).<br/>
+        /// Included only in responses
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -225,7 +237,8 @@ namespace Ultravox
             string freeTimeRemaining = default!,
             int activeCalls = default!,
             int priorityCallSlots = default!,
-            bool allowsFreeShortCalls = default!)
+            bool allowsFreeShortCalls = default!,
+            bool allowsExternalTts = default!)
         {
             this.AccountId = accountId;
             this.Name = name;
@@ -244,6 +257,7 @@ namespace Ultravox
             this.AllowsFreeShortCalls = allowsFreeShortCalls;
             this.AllowedVoices = allowedVoices;
             this.AllowedCorpora = allowedCorpora;
+            this.AllowsExternalTts = allowsExternalTts;
         }
 
         /// <summary>
