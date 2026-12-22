@@ -7,7 +7,7 @@ namespace Ultravox
         /// <summary>
         /// Test a tool by executing it with the provided parameters.<br/>
         /// Every property other than `authTokens` is treated as a value for one of the tool's dynamic parameters, matched by parameter name and sent in whichever location that parameter declares (query, path, header, or body). Properties that don't match a dynamic parameter are ignored. The tool's static and automatic parameters are filled in automatically, so they should not be supplied here.<br/>
-        /// Only HTTP tools can be tested. Tools requiring an Ultravox call token are rejected, since no call exists to issue one against.
+        /// Only HTTP tools can be tested. Tools requiring an Ultravox call token are rejected, since no call exists to issue one against. A test waits at most 30 seconds for the tool, even if its timeout is longer.
         /// </summary>
         /// <param name="toolId"></param>
         /// <param name="request"></param>
@@ -23,7 +23,7 @@ namespace Ultravox
         /// <summary>
         /// Test a tool by executing it with the provided parameters.<br/>
         /// Every property other than `authTokens` is treated as a value for one of the tool's dynamic parameters, matched by parameter name and sent in whichever location that parameter declares (query, path, header, or body). Properties that don't match a dynamic parameter are ignored. The tool's static and automatic parameters are filled in automatically, so they should not be supplied here.<br/>
-        /// Only HTTP tools can be tested. Tools requiring an Ultravox call token are rejected, since no call exists to issue one against.
+        /// Only HTTP tools can be tested. Tools requiring an Ultravox call token are rejected, since no call exists to issue one against. A test waits at most 30 seconds for the tool, even if its timeout is longer.
         /// </summary>
         /// <param name="toolId"></param>
         /// <param name="request"></param>
@@ -39,7 +39,7 @@ namespace Ultravox
         /// <summary>
         /// Test a tool by executing it with the provided parameters.<br/>
         /// Every property other than `authTokens` is treated as a value for one of the tool's dynamic parameters, matched by parameter name and sent in whichever location that parameter declares (query, path, header, or body). Properties that don't match a dynamic parameter are ignored. The tool's static and automatic parameters are filled in automatically, so they should not be supplied here.<br/>
-        /// Only HTTP tools can be tested. Tools requiring an Ultravox call token are rejected, since no call exists to issue one against.
+        /// Only HTTP tools can be tested. Tools requiring an Ultravox call token are rejected, since no call exists to issue one against. A test waits at most 30 seconds for the tool, even if its timeout is longer.
         /// </summary>
         /// <param name="toolId"></param>
         /// <param name="request"></param>
@@ -56,7 +56,7 @@ namespace Ultravox
         /// <summary>
         /// Test a tool by executing it with the provided parameters.<br/>
         /// Every property other than `authTokens` is treated as a value for one of the tool's dynamic parameters, matched by parameter name and sent in whichever location that parameter declares (query, path, header, or body). Properties that don't match a dynamic parameter are ignored. The tool's static and automatic parameters are filled in automatically, so they should not be supplied here.<br/>
-        /// Only HTTP tools can be tested. Tools requiring an Ultravox call token are rejected, since no call exists to issue one against.
+        /// Only HTTP tools can be tested. Tools requiring an Ultravox call token are rejected, since no call exists to issue one against. A test waits at most 30 seconds for the tool, even if its timeout is longer.
         /// </summary>
         /// <param name="toolId"></param>
         /// <param name="request"></param>
@@ -72,7 +72,7 @@ namespace Ultravox
         /// <summary>
         /// Test a tool by executing it with the provided parameters.<br/>
         /// Every property other than `authTokens` is treated as a value for one of the tool's dynamic parameters, matched by parameter name and sent in whichever location that parameter declares (query, path, header, or body). Properties that don't match a dynamic parameter are ignored. The tool's static and automatic parameters are filled in automatically, so they should not be supplied here.<br/>
-        /// Only HTTP tools can be tested. Tools requiring an Ultravox call token are rejected, since no call exists to issue one against.
+        /// Only HTTP tools can be tested. Tools requiring an Ultravox call token are rejected, since no call exists to issue one against. A test waits at most 30 seconds for the tool, even if its timeout is longer.
         /// </summary>
         /// <param name="toolId"></param>
         /// <param name="authTokens">
