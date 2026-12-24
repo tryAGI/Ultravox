@@ -328,7 +328,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       - in: query
@@ -453,7 +454,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -541,7 +543,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -574,7 +577,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -719,7 +723,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -759,7 +764,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       - in: query
@@ -925,7 +931,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -1047,7 +1054,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -1220,7 +1228,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -1398,7 +1407,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       - in: query
@@ -1587,7 +1597,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       - in: query
@@ -1638,7 +1649,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -1741,7 +1753,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -1807,7 +1820,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -1926,7 +1940,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -1953,7 +1968,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -2421,7 +2437,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       - in: query
@@ -2517,7 +2534,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       - in: query
@@ -2734,7 +2752,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -3033,7 +3052,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       - in: query
@@ -3187,7 +3207,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       - in: path
@@ -3265,7 +3286,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -3431,7 +3453,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       - in: query
@@ -3725,7 +3748,8 @@ paths:
       - name: pageSize
         required: false
         in: query
-        description: Number of results to return per page.
+        description: Number of results to return per page. A page of very large results
+          may have fewer.
         schema:
           type: integer
       tags:
@@ -6280,10 +6304,12 @@ components:
           items:
             type: string
             maxLength: 120
+          maxItems: 10
         events:
           type: array
           items:
             $ref: '#/components/schemas/EventsEnum'
+          maxItems: 4
         status:
           allOf:
           - $ref: '#/components/schemas/WebhookStatusEnum'
@@ -6878,10 +6904,12 @@ components:
           items:
             type: string
             maxLength: 120
+          maxItems: 10
         events:
           type: array
           items:
             $ref: '#/components/schemas/EventsEnum'
+          maxItems: 4
         status:
           allOf:
           - $ref: '#/components/schemas/WebhookStatusEnum'
