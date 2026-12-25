@@ -27,6 +27,7 @@ namespace Ultravox
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Ultravox.Voice>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Ultravox.Voice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Ultravox.PatchedVoice))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Ultravox.VoicePreview))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(float))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Ultravox.UltravoxV1CartesiaVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Ultravox.UltravoxV1CartesiaVoiceCartesiaGenerationConfig))]

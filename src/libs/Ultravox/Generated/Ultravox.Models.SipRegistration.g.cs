@@ -30,7 +30,7 @@ namespace Ultravox
         public required string Username { get; set; }
 
         /// <summary>
-        /// The SIP password for username.<br/>
+        /// The SIP password for username. An update that changes proxy or outboundProxy must include it. At most 127 bytes in UTF-8.<br/>
         /// Included only in requests
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("password")]
@@ -78,7 +78,7 @@ namespace Ultravox
         /// The SIP server to register with.
         /// </param>
         /// <param name="password">
-        /// The SIP password for username.<br/>
+        /// The SIP password for username. An update that changes proxy or outboundProxy must include it. At most 127 bytes in UTF-8.<br/>
         /// Included only in requests
         /// </param>
         /// <param name="outboundProxy">

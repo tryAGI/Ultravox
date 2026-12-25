@@ -27,11 +27,11 @@ namespace Ultravox
             };
         partial void PreparePreviewVoiceArguments(
             global::System.Net.Http.HttpClient httpClient,
-            global::Ultravox.Voice request);
+            global::Ultravox.VoicePreview request);
         partial void PreparePreviewVoiceRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
-            global::Ultravox.Voice request);
+            global::Ultravox.VoicePreview request);
         partial void ProcessPreviewVoiceResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -50,7 +50,7 @@ namespace Ultravox
         /// <exception cref="global::Ultravox.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<byte[]> PreviewVoiceAsync(
 
-            global::Ultravox.Voice request,
+            global::Ultravox.VoicePreview request,
             global::Ultravox.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -72,7 +72,7 @@ namespace Ultravox
         /// <exception cref="global::Ultravox.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::System.IO.Stream> PreviewVoiceAsStreamAsync(
 
-            global::Ultravox.Voice request,
+            global::Ultravox.VoicePreview request,
             global::Ultravox.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -437,7 +437,7 @@ namespace Ultravox
         /// <exception cref="global::Ultravox.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Ultravox.AutoSDKHttpResponse<global::System.IO.Stream>> PreviewVoiceAsStreamAsResponseAsync(
 
-            global::Ultravox.Voice request,
+            global::Ultravox.VoicePreview request,
             global::Ultravox.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -805,7 +805,7 @@ namespace Ultravox
         /// <exception cref="global::Ultravox.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Ultravox.AutoSDKHttpResponse<byte[]>> PreviewVoiceAsResponseAsync(
 
-            global::Ultravox.Voice request,
+            global::Ultravox.VoicePreview request,
             global::Ultravox.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -1196,6 +1196,10 @@ namespace Ultravox
         /// <summary>
         /// Performs a test generation of a voice, returning the resulting audio or error.
         /// </summary>
+        /// <param name="voiceId">
+        /// The voice the definition was read from, if any. Its credentials are used where the definition has `&lt;redacted&gt;`.<br/>
+        /// Included only in requests
+        /// </param>
         /// <param name="name"></param>
         /// <param name="description"></param>
         /// <param name="primaryLanguage">
@@ -1213,13 +1217,15 @@ namespace Ultravox
         public async global::System.Threading.Tasks.Task<byte[]> PreviewVoiceAsync(
             string name,
             global::Ultravox.UltravoxV1ExternalVoice definition,
+            global::System.Guid? voiceId = default,
             string? description = default,
             string? primaryLanguage = default,
             global::Ultravox.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
-            var __request = new global::Ultravox.Voice
+            var __request = new global::Ultravox.VoicePreview
             {
+                VoiceId = voiceId,
                 Name = name,
                 Description = description,
                 PrimaryLanguage = primaryLanguage,

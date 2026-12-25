@@ -429,6 +429,7 @@ namespace Ultravox
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Ultravox.UltravoxV1BaseToolDefinition))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Ultravox.UsageResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Ultravox.BillingUsageDay>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Ultravox.VoicePreview))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Ultravox.UltravoxV1CallTemplateInitialOutputMedium), TypeInfoPropertyName = "UltravoxV1CallTemplateInitialOutputMedium2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(float))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1SelectedTool>))]

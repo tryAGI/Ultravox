@@ -3394,7 +3394,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/Voice'
+              $ref: '#/components/schemas/VoicePreview'
         required: true
       security:
       - apiKeyAuth: []
@@ -6108,7 +6108,9 @@ components:
         password:
           type: string
           writeOnly: true
-          description: The SIP password for username.
+          description: The SIP password for username. An update that changes proxy
+            or outboundProxy must include it. At most 127 bytes in UTF-8.
+          maxLength: 127
         proxy:
           type: string
           description: The SIP server to register with.
@@ -6585,7 +6587,9 @@ components:
         password:
           type: string
           writeOnly: true
-          description: The SIP password for username.
+          description: The SIP password for username. An update that changes proxy
+            or outboundProxy must include it. At most 127 bytes in UTF-8.
+          maxLength: 127
         proxy:
           type: string
           description: The SIP server to register with.
@@ -6879,6 +6883,33 @@ components:
       - replacedBy
       - replacementFor
       - voiceId
+    VoicePreview:
+      type: object
+      properties:
+        voiceId:
+          type: string
+          format: uuid
+          writeOnly: true
+          description: The voice the definition was read from, if any. Its credentials
+            are used where the definition has `<redacted>`.
+        name:
+          type: string
+          maxLength: 40
+        description:
+          type: string
+          nullable: true
+          maxLength: 240
+        primaryLanguage:
+          type: string
+          nullable: true
+          description: BCP47 language code for the primary language supported by this
+            voice.
+          maxLength: 10
+        definition:
+          $ref: '#/components/schemas/ultravox.v1.ExternalVoice'
+      required:
+      - definition
+      - name
     Webhook:
       type: object
       properties:
