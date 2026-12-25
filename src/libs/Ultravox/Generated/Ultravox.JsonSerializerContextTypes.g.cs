@@ -734,607 +734,611 @@ namespace Ultravox
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallTemplateInitialOutputMedium? Type174 { get; set; }
+        public global::Ultravox.VoicePreview? Type174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public float? Type175 { get; set; }
+        public global::Ultravox.UltravoxV1CallTemplateInitialOutputMedium? Type175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1SelectedTool>? Type176 { get; set; }
+        public float? Type176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SelectedTool? Type177 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1SelectedTool>? Type177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallTemplateRetentionPolicy? Type178 { get; set; }
+        public global::Ultravox.UltravoxV1SelectedTool? Type178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallTemplateAdmissionPreference? Type179 { get; set; }
+        public global::Ultravox.UltravoxV1CallTemplateRetentionPolicy? Type179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1MediumRestriction? Type180 { get; set; }
+        public global::Ultravox.UltravoxV1CallTemplateAdmissionPreference? Type180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1SelectedTrigger>? Type181 { get; set; }
+        public global::Ultravox.UltravoxV1MediumRestriction? Type181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SelectedTrigger? Type182 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1SelectedTrigger>? Type182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1Handoff>? Type183 { get; set; }
+        public global::Ultravox.UltravoxV1SelectedTrigger? Type183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1Handoff? Type184 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1Handoff>? Type184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CorpusStats? Type185 { get; set; }
+        public global::Ultravox.UltravoxV1Handoff? Type185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CorpusDocumentMetadata? Type186 { get; set; }
+        public global::Ultravox.UltravoxV1CorpusStats? Type186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CorpusQueryResult? Type187 { get; set; }
+        public global::Ultravox.UltravoxV1CorpusDocumentMetadata? Type187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CorpusQueryResultCitation? Type188 { get; set; }
+        public global::Ultravox.UltravoxV1CorpusQueryResult? Type188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SourceStats? Type189 { get; set; }
+        public global::Ultravox.UltravoxV1CorpusQueryResultCitation? Type189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CrawlSpec? Type190 { get; set; }
+        public global::Ultravox.UltravoxV1SourceStats? Type190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1UploadSpec? Type191 { get; set; }
+        public global::Ultravox.UltravoxV1CrawlSpec? Type191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1AdvancedSpec? Type192 { get; set; }
+        public global::Ultravox.UltravoxV1UploadSpec? Type192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1MessageRole? Type193 { get; set; }
+        public global::Ultravox.UltravoxV1AdvancedSpec? Type193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1MessageMedium? Type194 { get; set; }
+        public global::Ultravox.UltravoxV1MessageRole? Type194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1InCallTimespan? Type195 { get; set; }
+        public global::Ultravox.UltravoxV1MessageMedium? Type195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.GoogleProtobufValue? Type196 { get; set; }
+        public global::Ultravox.UltravoxV1InCallTimespan? Type196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1AdvancedSpecDocumentDetails>? Type197 { get; set; }
+        public global::Ultravox.GoogleProtobufValue? Type197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1AdvancedSpecDocumentDetails? Type198 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1AdvancedSpecDocumentDetails>? Type198 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1AutomaticParameter? Type199 { get; set; }
+        public global::Ultravox.UltravoxV1AdvancedSpecDocumentDetails? Type199 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1AutomaticParameterLocation? Type200 { get; set; }
+        public global::Ultravox.UltravoxV1AutomaticParameter? Type200 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1AutomaticParameterKnownValue? Type201 { get; set; }
+        public global::Ultravox.UltravoxV1AutomaticParameterLocation? Type201 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1BaseClientToolDetails? Type202 { get; set; }
+        public global::Ultravox.UltravoxV1AutomaticParameterKnownValue? Type202 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1BaseDataConnectionToolDetails? Type203 { get; set; }
+        public global::Ultravox.UltravoxV1BaseClientToolDetails? Type203 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1BaseHttpToolDetails? Type204 { get; set; }
+        public global::Ultravox.UltravoxV1BaseDataConnectionToolDetails? Type204 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1DynamicParameter>? Type205 { get; set; }
+        public global::Ultravox.UltravoxV1BaseHttpToolDetails? Type205 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1DynamicParameter? Type206 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1DynamicParameter>? Type206 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1StaticParameter>? Type207 { get; set; }
+        public global::Ultravox.UltravoxV1DynamicParameter? Type207 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StaticParameter? Type208 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1StaticParameter>? Type208 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1AutomaticParameter>? Type209 { get; set; }
+        public global::Ultravox.UltravoxV1StaticParameter? Type209 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1ToolRequirements? Type210 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1AutomaticParameter>? Type210 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1BaseToolDefinitionDefaultReaction? Type211 { get; set; }
+        public global::Ultravox.UltravoxV1ToolRequirements? Type211 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StaticToolResponse? Type212 { get; set; }
+        public global::Ultravox.UltravoxV1BaseToolDefinitionDefaultReaction? Type212 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallMediumWebRtcMedium? Type213 { get; set; }
+        public global::Ultravox.UltravoxV1StaticToolResponse? Type213 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallMediumTwilioMedium? Type214 { get; set; }
+        public global::Ultravox.UltravoxV1CallMediumWebRtcMedium? Type214 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallMediumWebSocketMedium? Type215 { get; set; }
+        public global::Ultravox.UltravoxV1CallMediumTwilioMedium? Type215 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallMediumTelnyxMedium? Type216 { get; set; }
+        public global::Ultravox.UltravoxV1CallMediumWebSocketMedium? Type216 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallMediumPlivoMedium? Type217 { get; set; }
+        public global::Ultravox.UltravoxV1CallMediumTelnyxMedium? Type217 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallMediumExotelMedium? Type218 { get; set; }
+        public global::Ultravox.UltravoxV1CallMediumPlivoMedium? Type218 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallMediumSipMedium? Type219 { get; set; }
+        public global::Ultravox.UltravoxV1CallMediumExotelMedium? Type219 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallMediumDtmfHandling? Type220 { get; set; }
+        public global::Ultravox.UltravoxV1CallMediumSipMedium? Type220 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallMediumDtmfUserTextMessage? Type221 { get; set; }
+        public global::Ultravox.UltravoxV1CallMediumDtmfHandling? Type221 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallMediumDtmfUserTextMessageUrgency? Type222 { get; set; }
+        public global::Ultravox.UltravoxV1CallMediumDtmfUserTextMessage? Type222 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1PlivoMediumOutgoingRequestParams? Type223 { get; set; }
+        public global::Ultravox.UltravoxV1CallMediumDtmfUserTextMessageUrgency? Type223 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SipMediumSipIncoming? Type224 { get; set; }
+        public global::Ultravox.UltravoxV1PlivoMediumOutgoingRequestParams? Type224 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SipMediumSipOutgoing? Type225 { get; set; }
+        public global::Ultravox.UltravoxV1SipMediumSipIncoming? Type225 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TelnyxMediumOutgoingRequestParams? Type226 { get; set; }
+        public global::Ultravox.UltravoxV1SipMediumSipOutgoing? Type226 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TwilioMediumOutgoingRequestParams? Type227 { get; set; }
+        public global::Ultravox.UltravoxV1TelnyxMediumOutgoingRequestParams? Type227 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1EnabledDataMessages? Type228 { get; set; }
+        public global::Ultravox.UltravoxV1TwilioMediumOutgoingRequestParams? Type228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1HttpCallToolDetails? Type229 { get; set; }
+        public global::Ultravox.UltravoxV1EnabledDataMessages? Type229 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1ClientCallToolDetails? Type230 { get; set; }
+        public global::Ultravox.UltravoxV1HttpCallToolDetails? Type230 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1DataConnectionCallToolDetails? Type231 { get; set; }
+        public global::Ultravox.UltravoxV1ClientCallToolDetails? Type231 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CallToolDefaultReaction? Type232 { get; set; }
+        public global::Ultravox.UltravoxV1DataConnectionCallToolDetails? Type232 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1Callback? Type233 { get; set; }
+        public global::Ultravox.UltravoxV1CallToolDefaultReaction? Type233 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CartesiaVoice? Type234 { get; set; }
+        public global::Ultravox.UltravoxV1Callback? Type234 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CartesiaVoiceCartesiaGenerationConfig? Type235 { get; set; }
+        public global::Ultravox.UltravoxV1CartesiaVoice? Type235 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1CorpusStatsStatus? Type236 { get; set; }
+        public global::Ultravox.UltravoxV1CartesiaVoiceCartesiaGenerationConfig? Type236 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1MimeTypeFilter? Type237 { get; set; }
+        public global::Ultravox.UltravoxV1CorpusStatsStatus? Type237 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1DataConnectionAudioConfig? Type238 { get; set; }
+        public global::Ultravox.UltravoxV1MimeTypeFilter? Type238 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1DataConnectionAudioConfigChannelMode? Type239 { get; set; }
+        public global::Ultravox.UltravoxV1DataConnectionAudioConfig? Type239 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1DynamicParameterLocation? Type240 { get; set; }
+        public global::Ultravox.UltravoxV1DataConnectionAudioConfigChannelMode? Type240 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1ElevenLabsVoice? Type241 { get; set; }
+        public global::Ultravox.UltravoxV1DynamicParameterLocation? Type241 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1ElevenLabsVoicePronunciationDictionaryReference>? Type242 { get; set; }
+        public global::Ultravox.UltravoxV1ElevenLabsVoice? Type242 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1ElevenLabsVoicePronunciationDictionaryReference? Type243 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1ElevenLabsVoicePronunciationDictionaryReference>? Type243 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1LmntVoice? Type244 { get; set; }
+        public global::Ultravox.UltravoxV1ElevenLabsVoicePronunciationDictionaryReference? Type244 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1GoogleVoice? Type245 { get; set; }
+        public global::Ultravox.UltravoxV1LmntVoice? Type245 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1InworldVoice? Type246 { get; set; }
+        public global::Ultravox.UltravoxV1GoogleVoice? Type246 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1RespeecherVoice? Type247 { get; set; }
+        public global::Ultravox.UltravoxV1InworldVoice? Type247 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1GenericVoice? Type248 { get; set; }
+        public global::Ultravox.UltravoxV1RespeecherVoice? Type248 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1FallbackAgentGreeting? Type249 { get; set; }
+        public global::Ultravox.UltravoxV1GenericVoice? Type249 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1FirstSpeakerSettingsUserGreeting? Type250 { get; set; }
+        public global::Ultravox.UltravoxV1FallbackAgentGreeting? Type250 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1FirstSpeakerSettingsAgentGreeting? Type251 { get; set; }
+        public global::Ultravox.UltravoxV1FirstSpeakerSettingsUserGreeting? Type251 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1GenericVoiceJsonByteEncoding? Type252 { get; set; }
+        public global::Ultravox.UltravoxV1FirstSpeakerSettingsAgentGreeting? Type252 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1ReplacementConversationHistory? Type253 { get; set; }
+        public global::Ultravox.UltravoxV1GenericVoiceJsonByteEncoding? Type253 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1HeaderApiKeyRequirement? Type254 { get; set; }
+        public global::Ultravox.UltravoxV1ReplacementConversationHistory? Type254 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1HttpAuthRequirement? Type255 { get; set; }
+        public global::Ultravox.UltravoxV1HeaderApiKeyRequirement? Type255 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1InworldVoiceDeliveryMode? Type256 { get; set; }
+        public global::Ultravox.UltravoxV1HttpAuthRequirement? Type256 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1MediumRestrictionAllowedMedium>? Type257 { get; set; }
+        public global::Ultravox.UltravoxV1InworldVoiceDeliveryMode? Type257 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1MediumRestrictionAllowedMedium? Type258 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1MediumRestrictionAllowedMedium>? Type258 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1MimeTypeSet? Type259 { get; set; }
+        public global::Ultravox.UltravoxV1MediumRestrictionAllowedMedium? Type259 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1QueryApiKeyRequirement? Type260 { get; set; }
+        public global::Ultravox.UltravoxV1MimeTypeSet? Type260 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1QueryCorpusRequest? Type261 { get; set; }
+        public global::Ultravox.UltravoxV1QueryApiKeyRequirement? Type261 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1ReplacementConversationHistoryMessageSegments? Type262 { get; set; }
+        public global::Ultravox.UltravoxV1QueryCorpusRequest? Type262 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1ReplacementConversationHistoryMessagesSegment>? Type263 { get; set; }
+        public global::Ultravox.UltravoxV1ReplacementConversationHistoryMessageSegments? Type263 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1ReplacementConversationHistoryMessagesSegment? Type264 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1ReplacementConversationHistoryMessagesSegment>? Type264 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1ReplacementConversationHistoryMessagesTemplate? Type265 { get; set; }
+        public global::Ultravox.UltravoxV1ReplacementConversationHistoryMessagesSegment? Type265 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1ReplacementConversationHistoryMessagesSlice? Type266 { get; set; }
+        public global::Ultravox.UltravoxV1ReplacementConversationHistoryMessagesTemplate? Type266 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SecurityOptions? Type267 { get; set; }
+        public global::Ultravox.UltravoxV1ReplacementConversationHistoryMessagesSlice? Type267 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1SecurityRequirements>? Type268 { get; set; }
+        public global::Ultravox.UltravoxV1SecurityOptions? Type268 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SecurityRequirements? Type269 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1SecurityRequirements>? Type269 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SecurityRequirement? Type270 { get; set; }
+        public global::Ultravox.UltravoxV1SecurityRequirements? Type270 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Ultravox.UltravoxV1SecurityRequirement>? Type271 { get; set; }
+        public global::Ultravox.UltravoxV1SecurityRequirement? Type271 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1UltravoxCallTokenRequirement? Type272 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Ultravox.UltravoxV1SecurityRequirement>? Type272 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SipFallbackHandlerResponse? Type273 { get; set; }
+        public global::Ultravox.UltravoxV1UltravoxCallTokenRequirement? Type273 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StartAgentCallRequest? Type274 { get; set; }
+        public global::Ultravox.UltravoxV1SipFallbackHandlerResponse? Type274 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StartCallRequest? Type275 { get; set; }
+        public global::Ultravox.UltravoxV1StartAgentCallRequest? Type275 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SipRejection? Type276 { get; set; }
+        public global::Ultravox.UltravoxV1StartCallRequest? Type276 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1SourceStatsStatus? Type277 { get; set; }
+        public global::Ultravox.UltravoxV1SipRejection? Type277 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StartAgentCallRequestInitialOutputMedium? Type278 { get; set; }
+        public global::Ultravox.UltravoxV1SourceStatsStatus? Type278 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1ToolOverrides? Type279 { get; set; }
+        public global::Ultravox.UltravoxV1StartAgentCallRequestInitialOutputMedium? Type279 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StartAgentCallRequestRetentionPolicy? Type280 { get; set; }
+        public global::Ultravox.UltravoxV1ToolOverrides? Type280 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StartAgentCallRequestAdmissionPreference? Type281 { get; set; }
+        public global::Ultravox.UltravoxV1StartAgentCallRequestRetentionPolicy? Type281 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerOverrides? Type282 { get; set; }
+        public global::Ultravox.UltravoxV1StartAgentCallRequestAdmissionPreference? Type282 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StartCallRequestFirstSpeaker? Type283 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerOverrides? Type283 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StartCallRequestInitialOutputMedium? Type284 { get; set; }
+        public global::Ultravox.UltravoxV1StartCallRequestFirstSpeaker? Type284 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StartCallRequestRetentionPolicy? Type285 { get; set; }
+        public global::Ultravox.UltravoxV1StartCallRequestInitialOutputMedium? Type285 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StartCallRequestAdmissionPreference? Type286 { get; set; }
+        public global::Ultravox.UltravoxV1StartCallRequestRetentionPolicy? Type286 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1StaticParameterLocation? Type287 { get; set; }
+        public global::Ultravox.UltravoxV1StartCallRequestAdmissionPreference? Type287 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TimedMessageEndBehavior? Type288 { get; set; }
+        public global::Ultravox.UltravoxV1StaticParameterLocation? Type288 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerEvent? Type289 { get; set; }
+        public global::Ultravox.UltravoxV1TimedMessageEndBehavior? Type289 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerCondition? Type290 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerEvent? Type290 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1TriggerAction>? Type291 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerCondition? Type291 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerAction? Type292 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1TriggerAction>? Type292 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerActionTernary? Type293 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerAction? Type293 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerActionSetLocalVariable? Type294 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerActionTernary? Type294 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerActionIncrementLocalVariable? Type295 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerActionSetLocalVariable? Type295 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerActionStartTimer? Type296 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerActionIncrementLocalVariable? Type296 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerActionCancelTimer? Type297 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerActionStartTimer? Type297 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerActionSetSharedVariable? Type298 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerActionCancelTimer? Type298 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerActionIncrementSharedVariable? Type299 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerActionSetSharedVariable? Type299 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.UltravoxV1TriggerConditionOperator? Type300 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerActionIncrementSharedVariable? Type300 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1TriggerCondition>? Type301 { get; set; }
+        public global::Ultravox.UltravoxV1TriggerConditionOperator? Type301 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.AudioClipsCreateRequest? Type302 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1TriggerCondition>? Type302 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type303 { get; set; }
+        public global::Ultravox.AudioClipsCreateRequest? Type303 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.ToolsCreateRequest? Type304 { get; set; }
+        public byte[]? Type304 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.ToolsTestCreateRequest? Type305 { get; set; }
+        public global::Ultravox.ToolsCreateRequest? Type305 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.VoicesCreateRequest? Type306 { get; set; }
+        public global::Ultravox.ToolsTestCreateRequest? Type306 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.AccountsMeUsageConcurrencyRetrieveBucket? Type307 { get; set; }
+        public global::Ultravox.VoicesCreateRequest? Type307 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.AgentsScheduledBatchesScheduledCallsListStatus? Type308 { get; set; }
+        public global::Ultravox.AccountsMeUsageConcurrencyRetrieveBucket? Type308 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.CallsEventsListMinimumSeverity? Type309 { get; set; }
+        public global::Ultravox.AgentsScheduledBatchesScheduledCallsListStatus? Type309 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.CallsMessagesListMode? Type310 { get; set; }
+        public global::Ultravox.CallsEventsListMinimumSeverity? Type310 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.ModelsListPurpose? Type311 { get; set; }
+        public global::Ultravox.CallsMessagesListMode? Type311 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.SchemaRetrieveFormat? Type312 { get; set; }
+        public global::Ultravox.ModelsListPurpose? Type312 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.SchemaRetrieveLang? Type313 { get; set; }
+        public global::Ultravox.SchemaRetrieveFormat? Type313 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.ToolsListOwnership? Type314 { get; set; }
+        public global::Ultravox.SchemaRetrieveLang? Type314 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.ToolsListSortOrder? Type315 { get; set; }
+        public global::Ultravox.ToolsListOwnership? Type315 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.VoicesListBillingStyle? Type316 { get; set; }
+        public global::Ultravox.ToolsListSortOrder? Type316 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.VoicesListOwnership? Type317 { get; set; }
+        public global::Ultravox.VoicesListBillingStyle? Type317 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.VoicesListProviderItem>? Type318 { get; set; }
+        public global::Ultravox.VoicesListOwnership? Type318 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.VoicesListProviderItem? Type319 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.VoicesListProviderItem>? Type319 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Ultravox.VoicesListReplacementStatus? Type320 { get; set; }
+        public global::Ultravox.VoicesListProviderItem? Type320 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.Account>? Type321 { get; set; }
+        public global::Ultravox.VoicesListReplacementStatus? Type321 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.AgentUsage>? Type322 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.Account>? Type322 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.CallTool>? Type323 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.AgentUsage>? Type323 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1CorpusQueryResult>? Type324 { get; set; }
+        public global::System.Collections.Generic.IList<global::Ultravox.CallTool>? Type324 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Ultravox.UltravoxV1CorpusQueryResult>? Type325 { get; set; }
 
         /// <summary>
         ///

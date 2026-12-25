@@ -448,7 +448,7 @@ namespace Ultravox
         /// The SIP username to register as.
         /// </param>
         /// <param name="password">
-        /// The SIP password for username.<br/>
+        /// The SIP password for username. An update that changes proxy or outboundProxy must include it. At most 127 bytes in UTF-8.<br/>
         /// Included only in requests
         /// </param>
         /// <param name="proxy">
