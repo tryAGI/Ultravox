@@ -320,7 +320,7 @@ namespace Ultravox
         public global::Ultravox.UltravoxV1DataConnectionConfig? DataConnectionConfig { get; set; }
 
         /// <summary>
-        /// Callbacks configuration for the call.
+        /// Callbacks configuration for the call. Their secrets may be left out of responses to API keys.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("callbacks")]
         public global::Ultravox.UltravoxV1Callbacks? Callbacks { get; set; }
@@ -464,7 +464,7 @@ namespace Ultravox
         /// Settings for exchanging data messages with an additional participant.
         /// </param>
         /// <param name="callbacks">
-        /// Callbacks configuration for the call.
+        /// Callbacks configuration for the call. Their secrets may be left out of responses to API keys.
         /// </param>
         /// <param name="sipDetails">
         /// SIP details for the call, if applicable.<br/>

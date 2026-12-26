@@ -36,7 +36,7 @@ namespace Ultravox
         public required string Url { get; set; }
 
         /// <summary>
-        ///
+        /// Shared secrets used to sign requests. A strong secret is auto-generated if omitted when creating a webhook. May be left out of responses to API keys, except the response to the request that set it. Leave it out of an update to keep the stored value.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("secrets")]
         public global::System.Collections.Generic.IList<string>? Secrets { get; set; }
@@ -84,7 +84,9 @@ namespace Ultravox
         /// <param name="agentId">
         /// If set, this webhook will be limited to calls with this agent.
         /// </param>
-        /// <param name="secrets"></param>
+        /// <param name="secrets">
+        /// Shared secrets used to sign requests. A strong secret is auto-generated if omitted when creating a webhook. May be left out of responses to API keys, except the response to the request that set it. Leave it out of an update to keep the stored value.
+        /// </param>
         /// <param name="lastStatusChange">
         /// Included only in responses
         /// </param>

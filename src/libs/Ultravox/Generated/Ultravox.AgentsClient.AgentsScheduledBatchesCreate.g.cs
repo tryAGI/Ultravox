@@ -463,7 +463,7 @@ namespace Ultravox
         /// The URL to which a request will be made (synchronously) when a call in the batch is created, excluding those with an outgoing medium. Required if any call has a non-outgoing medium and not allowed otherwise.
         /// </param>
         /// <param name="webhookSecret">
-        /// The signing secret for requests made to the webhookUrl. This is used to verify that the request came from Ultravox. If unset, an appropriate secret will be chosen for you (but you'll still need to make your endpoint aware of it to verify requests).
+        /// The signing secret for requests made to the webhookUrl. This is used to verify that the request came from Ultravox. If unset, an appropriate secret will be chosen for you (but you'll still need to make your endpoint aware of it to verify requests). May be left out of responses to API keys, except the response to the request that set it. Leave it out of an update to keep the stored value.
         /// </param>
         /// <param name="paused"></param>
         /// <param name="calls">
