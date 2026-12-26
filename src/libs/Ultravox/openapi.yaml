@@ -4558,7 +4558,8 @@ components:
         callbacks:
           allOf:
           - $ref: '#/components/schemas/ultravox.v1.Callbacks'
-          description: Callbacks configuration for the call.
+          description: Callbacks configuration for the call. Their secrets may be
+            left out of responses to API keys.
         sipDetails:
           allOf:
           - $ref: '#/components/schemas/CallSipDetails'
@@ -5065,7 +5066,9 @@ components:
             type: string
             maxLength: 120
           description: Shared secrets used to sign requests. A strong secret is auto-generated
-            if omitted.
+            if omitted for a new url. May be left out of responses to API keys, except
+            the response to the request that set it. Leave it out of an update to
+            keep the stored value.
           maxItems: 10
           minItems: 1
       required:
@@ -5988,7 +5991,9 @@ components:
           description: The signing secret for requests made to the webhookUrl. This
             is used to verify that the request came from Ultravox. If unset, an appropriate
             secret will be chosen for you (but you'll still need to make your endpoint
-            aware of it to verify requests).
+            aware of it to verify requests). May be left out of responses to API keys,
+            except the response to the request that set it. Leave it out of an update
+            to keep the stored value.
           maxLength: 120
         paused:
           type: boolean
@@ -6306,6 +6311,10 @@ components:
           items:
             type: string
             maxLength: 120
+          description: Shared secrets used to sign requests. A strong secret is auto-generated
+            if omitted when creating a webhook. May be left out of responses to API
+            keys, except the response to the request that set it. Leave it out of
+            an update to keep the stored value.
           maxItems: 10
         events:
           type: array
@@ -6473,7 +6482,9 @@ components:
           description: The signing secret for requests made to the webhookUrl. This
             is used to verify that the request came from Ultravox. If unset, an appropriate
             secret will be chosen for you (but you'll still need to make your endpoint
-            aware of it to verify requests).
+            aware of it to verify requests). May be left out of responses to API keys,
+            except the response to the request that set it. Leave it out of an update
+            to keep the stored value.
           maxLength: 120
         paused:
           type: boolean
@@ -6935,6 +6946,10 @@ components:
           items:
             type: string
             maxLength: 120
+          description: Shared secrets used to sign requests. A strong secret is auto-generated
+            if omitted when creating a webhook. May be left out of responses to API
+            keys, except the response to the request that set it. Leave it out of
+            an update to keep the stored value.
           maxItems: 10
         events:
           type: array

@@ -16,7 +16,7 @@ namespace Ultravox
         public required string Url { get; set; }
 
         /// <summary>
-        /// Shared secrets used to sign requests. A strong secret is auto-generated if omitted.
+        /// Shared secrets used to sign requests. A strong secret is auto-generated if omitted for a new url. May be left out of responses to API keys, except the response to the request that set it. Leave it out of an update to keep the stored value.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("secrets")]
         public global::System.Collections.Generic.IList<string>? Secrets { get; set; }
@@ -34,7 +34,7 @@ namespace Ultravox
         /// The URL to which POSTs will be sent.
         /// </param>
         /// <param name="secrets">
-        /// Shared secrets used to sign requests. A strong secret is auto-generated if omitted.
+        /// Shared secrets used to sign requests. A strong secret is auto-generated if omitted for a new url. May be left out of responses to API keys, except the response to the request that set it. Leave it out of an update to keep the stored value.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
